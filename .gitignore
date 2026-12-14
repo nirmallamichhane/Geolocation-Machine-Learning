@@ -1,0 +1,29 @@
+
+# Dataset / images
+data/
+*.jpg
+*.jpeg
+*.png
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Mac files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
