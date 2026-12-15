@@ -11,17 +11,17 @@ class ScratchCNN(nn.Module):
 
         self.features = nn.Sequential(
             #first convolution layer
-            nn.Conv2d(3,32,kernel_size = 3, padding = 1 ), #filter
+            nn.Conv2d(3,32,kernel_size = 3, padding = 1 ), #filter: 3x3, padding of 1
             nn.ReLU(),
             nn.MaxPool2d(2),
 
             #second layer of convolution
-            nn.Conv2d(32,64,kernel_size = 3, padding = 1), #filter
+            nn.Conv2d(32,64,kernel_size = 3, padding = 1), #filter: 3x3, padding of 1
             nn.ReLU(),
             nn.MaxPool2d(2),
 
             #third convolution layer
-            nn.Conv2d(64,128,kernel_size = 3, padding = 1),
+            nn.Conv2d(64,128,kernel_size = 3, padding = 1), #filter: 3x3, padding of 1
             nn.ReLU(),
             nn.MaxPool2d(2),
         )
@@ -31,7 +31,7 @@ class ScratchCNN(nn.Module):
             nn.Flatten(),
             nn.Linear(128,256),
             nn.ReLU(),
-            nn.Dropout(.5),
+            nn.Dropout(.5), #to reduce overfitting
             nn.Linear(256,3),
         )
 
